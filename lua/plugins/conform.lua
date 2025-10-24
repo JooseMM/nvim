@@ -10,6 +10,7 @@ return {
 					lua = { "stylua" },
 					css = { "prettier" },
 					html = { "prettier" },
+					htmlangular = { "prettier" },
 					javascript = { "prettier" },
 					typescript = { "prettier" },
 					typescriptreact = { "prettier" },
