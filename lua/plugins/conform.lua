@@ -16,6 +16,7 @@ return {
 					typescriptreact = { "prettier" },
 					javascriptreact = { "prettier" },
 					python = { "black" },
+					rust = { "rustfmt" }
 				},
 				default_format_opts = {
 					lsp_format = "never",

@@ -28,5 +28,6 @@ require("lazy").setup({
 		{ import = "plugins.plenary" },
 		{ import = "plugins.telescope", event = "BufRead" },
 		{ import = "plugins.treesitter", event = "BufRead" },
+		{ import = "plugins.indent-blackline", event = "BufRead"  },
 	},
 })
