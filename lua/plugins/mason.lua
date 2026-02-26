@@ -11,9 +11,20 @@ return {
 		config = function()
 			local lsp_zero = require("lsp-zero")
 			require("mason-lspconfig").setup({
-				ensure_installed = { "ts_ls", "html", "cssls", "lua_ls" },
+				ensure_installed = { "lua_ls" },
 				handlers = {
-					lsp_zero.default_setup,
+					function(server_name)
+						require("lspconfig")[server_name].setup({
+							on_attach = function(client, bufnr)
+								-- 🔒 disable ALL LSP formatting
+								client.server_capabilities.documentFormattingProvider = false
+								client.server_capabilities.documentRangeFormattingProvider = false
+
+								-- keep lsp-zero behavior
+								lsp_zero.on_attach(client, bufnr)
+							end,
+						})
+					end,
 				},
 			})
 		end,

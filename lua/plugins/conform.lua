@@ -1,7 +1,7 @@
 return {
 	{
 		"stevearc/conform.nvim",
-		vent = { "BufReadPre", "BufNewFile" },
+		event = { "BufReadPre", "BufNewFile" },
 		config = function()
 			local conform = require("conform")
 			conform.setup({
@@ -15,8 +15,18 @@ return {
 					typescript = { "prettier" },
 					typescriptreact = { "prettier" },
 					javascriptreact = { "prettier" },
+					javascriptsolidjs = { "prettier" },
+					typescriptsolidjs = { "prettier" },
 					python = { "black" },
-					rust = { "rustfmt" }
+					rust = { "rustfmt" },
+					cs = { "csharpier" },
+				},
+				formatters = {
+					csharpier = {
+						command = "csharpier",
+						args = { "format", "$FILENAME" },
+						stdin = false,
+					},
 				},
 				default_format_opts = {
 					lsp_format = "never",

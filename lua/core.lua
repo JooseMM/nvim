@@ -13,7 +13,8 @@ vim.opt.rtp:prepend(lazypath)
 
 require("lazy").setup({
 	spec = {
-		{ import = "plugins.gruvbox-material" },
+		-- { import = "plugins.gruvbox-material" },
+		{ import = "plugins.tokyo-night" },
 		{ import = "plugins.autopairs" },
 		{ import = "plugins.cmp" },
 		{ import = "plugins.colorizer" },

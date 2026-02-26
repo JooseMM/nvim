@@ -18,12 +18,12 @@ return {
 			require("tokyonight").setup(opts)
 			vim.cmd([[colorscheme tokyonight]])
 			-- Opciones personalizadas
-			vim.api.nvim_set_hl(0, "Normal", { bg = "NONE", fg = "NONE" })
-			vim.api.nvim_set_hl(0, "NormalNC", { bg = "NONE", fg = "NONE" })
-			vim.api.nvim_set_hl(0, "NormalFloat", { bg = "NONE", fg = "NONE" })
-			vim.api.nvim_set_hl(0, "FloatBorder", { bg = "NONE", fg = "NONE" })
+			-- vim.api.nvim_set_hl(0, "Normal", { bg = "NONE", fg = "NONE" })
+			-- vim.api.nvim_set_hl(0, "NormalNC", { bg = "NONE", fg = "NONE" })
+			-- vim.api.nvim_set_hl(0, "NormalFloat", { bg = "NONE", fg = "NONE" })
+			-- vim.api.nvim_set_hl(0, "FloatBorder", { bg = "NONE", fg = "NONE" })
 			-- True color support
-			vim.opt.termguicolors = true
+			-- vim.opt.termguicolors = true
 			-- Cursor estilo bloque
 			vim.cmd([[ set guicursor=n-v-c-i:block ]])
 		end,
