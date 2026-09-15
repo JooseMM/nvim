@@ -14,17 +14,13 @@ return {
 				ensure_installed = {
 					"lua_ls",
 					"rust_analyzer",
-					"tailwindcss-language-server",
-					"docker-compose-language-service",
-					"docker-compose-language-service",
-					"docker-language-server",
-					"html-lsp",
-					"lua-language-server",
+					"tailwindcss",
+					"docker_compose_language_service",
+					"dockerls",
+					"html",
 					"omnisharp",
-					"rust-analyzer",
 					"sqls",
-					"stylua",
-					"typescript-language-server",
+					"ts_ls",
 				},
 				handlers = {
 					function(server_name)
