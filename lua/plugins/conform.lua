@@ -12,6 +12,7 @@ return {
 					html = { "prettier" },
 					htmlangular = { "prettier" },
 					javascript = { "prettier" },
+					json = { "prettier" },
 					typescript = { "prettier" },
 					typescriptreact = { "prettier" },
 					javascriptreact = { "prettier" },
@@ -20,6 +21,10 @@ return {
 					python = { "black" },
 					rust = { "rustfmt" },
 					cs = { "csharpier" },
+					sql = { "sql-formatter" },
+					markdown = { "mdformat"},
+					c = { "clang-format" },
+					cpp = { "clang-format" },
 				},
 				formatters = {
 					csharpier = {

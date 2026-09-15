@@ -11,16 +11,27 @@ return {
 		config = function()
 			local lsp_zero = require("lsp-zero")
 			require("mason-lspconfig").setup({
-				ensure_installed = { "lua_ls" },
+				ensure_installed = {
+					"lua_ls",
+					"rust_analyzer",
+					"tailwindcss-language-server",
+					"docker-compose-language-service",
+					"docker-compose-language-service",
+					"docker-language-server",
+					"html-lsp",
+					"lua-language-server",
+					"omnisharp",
+					"rust-analyzer",
+					"sqls",
+					"stylua",
+					"typescript-language-server",
+				},
 				handlers = {
 					function(server_name)
 						require("lspconfig")[server_name].setup({
 							on_attach = function(client, bufnr)
-								-- 🔒 disable ALL LSP formatting
 								client.server_capabilities.documentFormattingProvider = false
 								client.server_capabilities.documentRangeFormattingProvider = false
-
-								-- keep lsp-zero behavior
 								lsp_zero.on_attach(client, bufnr)
 							end,
 						})

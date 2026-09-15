@@ -9,8 +9,8 @@ return {
 			local lint = require("lint")
 
 			lint.linters_by_ft = {
-				typescript = { "eslint_d" },
-				typescriptreact = { "eslint_d" },
+				typescript = { "biomejs" },
+				typescriptreact = { "biomejs" },
 			}
 
 			local lint_augroup = vim.api.nvim_create_augroup("lint", { clear = true })
