@@ -1,15 +1,19 @@
 vim.g.mapleader = " "
+
 --copy to sys clipboard
 vim.keymap.set("v", "<leader>y", '"+y', {})
 vim.keymap.set("n", "<leader>p", '"+p', {})
+
 --Telescope
 vim.keymap.set("n", "<leader>ff", "<cmd>Telescope find_files<cr>", {})
 vim.keymap.set("n", "<leader>fw", "<cmd>Telescope live_grep<cr>", {})
+
 --Splits
 vim.keymap.set("n", "<leader>v", "<cmd>vs<cr>", {})
 vim.keymap.set("n", "<leader>s", "<cmd>split<cr>", {})
 vim.keymap.set("n", "+", "5<C-w>>", {})
 vim.keymap.set("n", "-", "5<C-w><", {})
+
 -- LSP
 vim.keymap.set("n", "<leader>a", function()
 	vim.lsp.buf.code_action()

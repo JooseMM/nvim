@@ -33,9 +33,6 @@ return {
 						stdin = false,
 					},
 				},
-				default_format_opts = {
-					lsp_format = "never",
-				},
 			})
 		end,
 	},

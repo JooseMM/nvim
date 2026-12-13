@@ -15,11 +15,7 @@ return {
 					"lua_ls",
 					"rust_analyzer",
 					"tailwindcss",
-					"docker_compose_language_service",
-					"dockerls",
 					"html",
-					"omnisharp",
-					"sqls",
 					"ts_ls",
 				},
 				handlers = {
