@@ -23,7 +23,6 @@ require("lazy").setup({
 		{ import = "plugins.mason" },
 		{ import = "plugins.lsp-zero" },
 		{ import = "plugins.lualine" },
-		{ import = "plugins.noice" },
 		{ import = "plugins.oil" },
 		{ import = "plugins.plenary" },
 		{ import = "plugins.treesitter", event = "BufRead" },

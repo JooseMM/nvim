@@ -1,3 +1,4 @@
+-- Global vim type
 vim.lsp.config("lua_ls", {
 	settings = {
 		Lua = {
@@ -15,10 +16,11 @@ vim.lsp.config("lua_ls", {
 	},
 })
 
-vim.o.relativenumber = true
-vim.o.wrap = false
-vim.o.shiftwidth = 4
-vim.o.laststatus = 3
+-- Find
+if vim.fn.executable("rg") == 1 then
+  vim.opt.grepprg = "rg --vimgrep --smart-case"
+  vim.opt.grepformat = "%f:%l:%c:%m"
+end
 
 -- Search current directory and all subdirectories
 vim.opt.path:append("**")
@@ -40,3 +42,10 @@ vim.opt.suffixesadd:append(".ts")
 vim.opt.suffixesadd:append(".tsx")
 vim.opt.suffixesadd:append(".js")
 vim.opt.suffixesadd:append(".rs")
+
+-- UI
+vim.o.relativenumber = true
+vim.o.wrap = false
+vim.o.shiftwidth = 4
+vim.o.laststatus = 3
+
