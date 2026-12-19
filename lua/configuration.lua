@@ -18,8 +18,8 @@ vim.lsp.config("lua_ls", {
 
 -- Find
 if vim.fn.executable("rg") == 1 then
-  vim.opt.grepprg = "rg --vimgrep --smart-case"
-  vim.opt.grepformat = "%f:%l:%c:%m"
+	vim.opt.grepprg = "rg --vimgrep --smart-case"
+	vim.opt.grepformat = "%f:%l:%c:%m"
 end
 
 -- Search current directory and all subdirectories
@@ -48,4 +48,3 @@ vim.o.relativenumber = true
 vim.o.wrap = false
 vim.o.shiftwidth = 4
 vim.o.laststatus = 3
-
