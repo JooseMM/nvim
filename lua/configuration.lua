@@ -18,8 +18,8 @@ vim.lsp.config("lua_ls", {
 
 -- Find
 if vim.fn.executable("rg") == 1 then
-  vim.opt.grepprg = "rg --vimgrep --smart-case"
-  vim.opt.grepformat = "%f:%l:%c:%m"
+	vim.opt.grepprg = "rg --vimgrep --smart-case"
+	vim.opt.grepformat = "%f:%l:%c:%m"
 end
 
 -- Search current directory and all subdirectories
@@ -51,10 +51,11 @@ vim.o.laststatus = 3
 
 -- Use PowerShell as default shell if on Windows
 if vim.fn.has("win32") == 1 or vim.fn.has("win64") == 1 then
-    vim.o.shell = "powershell.exe"
-    vim.o.shellcmdflag = "-NoLogo -NoProfile -ExecutionPolicy RemoteSigned -Command"
-    vim.o.shellredir = "2>&1 | Out-File -Encoding UTF8"
-    vim.o.shellpipe = "2>&1 | Out-File -Encoding UTF8"
-    vim.o.shellquote = ""
-    vim.o.shellxquote = ""
+	vim.o.shell = "pwsh"
+	vim.o.shellcmdflag =
+		"-NoLogo -ExecutionPolicy RemoteSigned -Command . 'C:\\Users\\jose.moreno\\Documents\\PowerShell\\Microsoft.PowerShell_profile.ps1'"
+	vim.o.shellredir = "2>&1 | Out-File -Encoding UTF8 %s"
+	vim.o.shellpipe = "2>&1 | Out-File -Encoding UTF8 %s; exit $LastExitCode"
+	vim.o.shellquote = ""
+	vim.o.shellxquote = ""
 end
