@@ -56,10 +56,10 @@ Rules:
 		end
 		if not success and attempts < max_retries then
 			vim.notify(
-				"Gemini generation failed, retrying (" .. attempts .. "/" .. max_retries .. ")...",
+				"Gemini generation failed, retrying in 20s (" .. attempts .. "/" .. max_retries .. ")...",
 				vim.log.levels.WARN
 			)
-			vim.wait(5000)
+			vim.wait(20000)
 		end
 	end
 	--

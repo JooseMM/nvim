@@ -1,29 +1,26 @@
 return {
 	{
 		"nvim-treesitter/nvim-treesitter",
+		branch = "main",
+		lazy = false,
 		build = ":TSUpdate",
 		config = function()
-			local configs = require("nvim-treesitter.configs")
+			require("nvim-treesitter").install({
+				"c",
+				"lua",
+				"vim",
+				"vimdoc",
+				"javascript",
+				"json",
+				"typescript",
+				"html",
+				"rust",
+			})
 
-			configs.setup({
-				ensure_installed = {
-					"c",
-					"lua",
-					"vim",
-					"vimdoc",
-					"query",
-					"javascript",
-					"json",
-					"typescript",
-					"go",
-					"html",
-					"angular",
-					"rust",
-					"c_sharp",
-				},
-				sync_install = false,
-				highlight = { enable = true },
-				indent = { enable = false },
+			vim.api.nvim_create_autocmd("FileType", {
+				callback = function(args)
+					pcall(vim.treesitter.start, args.buf)
+				end,
 			})
 		end,
 	},

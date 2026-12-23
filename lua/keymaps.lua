@@ -5,15 +5,16 @@ vim.keymap.set("v", "<leader>y", '"+y', {})
 vim.keymap.set("n", "<leader>p", '"+p', {})
 
 --Splits
-vim.keymap.set("n", "<leader>v", "<cmd>vs<cr>", {})
-vim.keymap.set("n", "<leader>s", "<cmd>split<cr>", {})
-vim.keymap.set("n", "+", "5<C-w>>", {})
-vim.keymap.set("n", "-", "5<C-w><", {})
+vim.keymap.set("n", "<leader>>", "2<C-w>>", {})
+vim.keymap.set("n", "<leader><", "2<C-w><", {})
+vim.keymap.set("n", "<leader>+", "2<C-w>+", {})
+vim.keymap.set("n", "<leader>-", "2<C-w>-", {})
 
 -- LSP
 vim.keymap.set("n", "<leader>a", function()
 	vim.lsp.buf.code_action()
 end)
+
 vim.keymap.set("n", "<leader>r", function()
 	vim.lsp.buf.rename()
 end)
